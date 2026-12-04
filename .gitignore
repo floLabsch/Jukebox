@@ -22,3 +22,24 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+# Maven Build-Dateien
+target/
+
+# Lokale VS-Code-Einstellungen
+.vscode/
+
+# SQLite temporaere Dateien
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Log-Dateien
+*.log
+
+# Lokale Datenbank
+/database/musikvoting.db
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.db.backup
